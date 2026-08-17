@@ -1,0 +1,49 @@
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\arm-none-eabi\thumb\v7e-m+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	16	static
+../Core/Inc/Game/Graphics/GraphObject.h:25:16:virtual void ELE3312::GraphObject::setup(const ELE3312::Rect&, ELE3312::Display*)	24	static
+../Core/Src/Game/Game.cpp:46:2:ELE3312::Game::Game()	16	static
+../Core/Src/Game/Game.cpp:53:7:void ELE3312::Game::setup(peripheral_handles*)	32	static
+../Core/Src/Game/Game.cpp:80:6:void ELE3312::Game::run()	104	static
+../Core/Src/Game/Game.cpp:168:6:void ELE3312::Game::handleUART(uint8_t)	16	static
+../Core/Src/Game/Game.cpp:178:6:void ELE3312::Game::handleUART(uint8_t*, uint16_t)	24	static
+../Core/Inc/Game/Game.h:58:10:ELE3312::Game::~Game()	16	static
+../Core/Inc/Game/Game.h:58:10:virtual ELE3312::Game::~Game()	16	static
+../Core/Src/Game/Game.cpp:181:1:void __static_initialization_and_destruction_0()	8	static
+../Core/Inc/Game/Sections/VictoryScreen.h:36:10:ELE3312::VictoryScreen::~VictoryScreen()	16	static
+../Core/Inc/Game/Sections/VictoryScreen.h:36:10:virtual ELE3312::VictoryScreen::~VictoryScreen()	16	static
+../Core/Inc/Game/Graphics/GraphObject.h:22:8:ELE3312::GraphObject::~GraphObject()	16	static
+../Core/Inc/Interfaces/Sound/Note.h:37:10:ELE3312::Note::~Note()	16	static
+../Core/Inc/Interfaces/Sound/Note.h:37:10:virtual ELE3312::Note::~Note()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/PowerBar.h:28:7:ELE3312::PowerBar::~PowerBar()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/PacMan.h:22:10:ELE3312::PacMan::~PacMan()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/PacMan.h:22:10:virtual ELE3312::PacMan::~PacMan()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/Ghost.h:23:10:ELE3312::Ghost::~Ghost()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/Ghost.h:23:10:virtual ELE3312::Ghost::~Ghost()	16	static
+../Core/Inc/Game/Sections/Combat.h:48:10:ELE3312::Combat::~Combat()	16	static
+../Core/Inc/Game/Sections/Combat.h:48:10:virtual ELE3312::Combat::~Combat()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/Maze.h:42:10:ELE3312::Maze::~Maze()	16	static
+../Core/Inc/Game/Graphics/GraphObjects/Maze.h:42:10:virtual ELE3312::Maze::~Maze()	16	static
+../Core/Inc/Game/Sections/LabyrinthGame.h:40:10:ELE3312::LabyrinthGame::~LabyrinthGame()	16	static
+../Core/Inc/Game/Sections/LabyrinthGame.h:40:10:virtual ELE3312::LabyrinthGame::~LabyrinthGame()	16	static
+../Core/Inc/Game/Sections/Menu.h:40:10:ELE3312::Menu::~Menu()	16	static
+../Core/Inc/Game/Sections/Menu.h:40:10:virtual ELE3312::Menu::~Menu()	16	static
+../Core/Inc/Game/Player/Player.h:41:12:ELE3312::Player::~Player()	16	static
+../Core/Inc/Game/Player/Player.h:41:12:virtual ELE3312::Player::~Player()	16	static
+../Core/Inc/Game/Player/PlayerManager.h:19:8:ELE3312::PlayerManager::~PlayerManager()	16	static
+../Core/Inc/NucleoImp/Sound/DACSound.h:32:10:ELE3312::DACSound::~DACSound()	16	static
+../Core/Inc/NucleoImp/Sound/DACSound.h:32:10:virtual ELE3312::DACSound::~DACSound()	16	static
+../Core/Inc/NucleoImp/Distance/HCSR04Distance.h:20:12:ELE3312::HCSR04Distance::~HCSR04Distance()	16	static
+../Core/Inc/NucleoImp/Distance/HCSR04Distance.h:20:12:virtual ELE3312::HCSR04Distance::~HCSR04Distance()	16	static
+../Core/Inc/NucleoImp/MotionInput/MPU6050MotionInput.h:29:10:ELE3312::MPU6050MotionInput::~MPU6050MotionInput()	16	static
+../Core/Inc/NucleoImp/MotionInput/MPU6050MotionInput.h:29:10:virtual ELE3312::MPU6050MotionInput::~MPU6050MotionInput()	16	static
+../Core/Src/Game/Game.cpp:181:1:void __static_initialization_and_destruction_1()	8	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/stl_vector.h:733:7:std::vector<_Tp, _Alloc>::~vector() [with _Tp = ELE3312::Sprite*; _Alloc = std::allocator<ELE3312::Sprite*>]	40	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/stl_vector.h:133:14:std::_Vector_base<ELE3312::Sprite*, std::allocator<ELE3312::Sprite*> >::_Vector_impl::~_Vector_impl()	24	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/stl_vector.h:367:7:std::_Vector_base<_Tp, _Alloc>::~_Vector_base() [with _Tp = ELE3312::Sprite*; _Alloc = std::allocator<ELE3312::Sprite*>]	16	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/stl_vector.h:301:7:std::_Vector_base<_Tp, _Alloc>::_Tp_alloc_type& std::_Vector_base<_Tp, _Alloc>::_M_get_Tp_allocator() [with _Tp = ELE3312::Sprite*; _Alloc = std::allocator<ELE3312::Sprite*>]	16	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/stl_vector.h:386:7:void std::_Vector_base<_Tp, _Alloc>::_M_deallocate(pointer, std::size_t) [with _Tp = ELE3312::Sprite*; _Alloc = std::allocator<ELE3312::Sprite*>]	40	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\stl_construct.h:182:5:void std::_Destroy(_ForwardIterator, _ForwardIterator) [with _ForwardIterator = ELE3312::Sprite**]	16	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\new_allocator.h:104:7:std::__new_allocator<_Tp>::~__new_allocator() [with _Tp = ELE3312::Sprite*]	16	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\stl_construct.h:172:9:static void std::_Destroy_aux<true>::__destroy(_ForwardIterator, _ForwardIterator) [with _ForwardIterator = ELE3312::Sprite**]	16	static
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\new_allocator.h:156:7:void std::__new_allocator<_Tp>::deallocate(_Tp*, size_type) [with _Tp = ELE3312::Sprite*]	24	static
+../Core/Src/Game/Game.cpp:181:1:cpp)	8	static
+../Core/Src/Game/Game.cpp:181:1:cpp)	8	static

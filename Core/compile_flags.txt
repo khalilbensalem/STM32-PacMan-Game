@@ -1,0 +1,7 @@
+-I/home/joerg/STM32CubeIDE/workspace_1.19.0/PacMan/Core/Inc/
+-I/home/joerg/STM32CubeIDE/workspace_1.19.0/PacMan/Drivers/STM32F4xx_HAL_Driver/Inc
+-I/home/joerg/STM32CubeIDE/workspace_1.19.0/PacMan/Drivers/CMSIS/Device/ST/STM32F4xx/Include/
+-I/home/joerg/STM32CubeIDE/workspace_1.19.0/PacMan/Drivers/CMSIS/Include/
+-DSTM32F446xx
+-xc++
+

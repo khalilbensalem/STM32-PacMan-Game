@@ -1,0 +1,18 @@
+../Core/Inc/Interfaces/Sound/Sound.h:31:15:virtual void ELE3312::Sound::setWaveform(ELE3312::Waveform)	1
+../Core/Inc/Interfaces/Sound/Sound.h:32:15:virtual bool ELE3312::Sound::isEnabled() const	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:20:6:void ELE3312::HAL_DAC_ConvCpltCallbackCh1(DAC_HandleTypeDef*)	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:34:6:void ELE3312::DACSound::setup(DAC_HandleTypeDef*, TIM_HandleTypeDef*, uint64_t)	1
+../Core/Inc/Interfaces/Sound/Sound.h:24:7:ELE3312::Sound::Sound()	1
+../Core/Inc/Interfaces/Sound/Note.h:37:10:ELE3312::Note::~Note()	1
+../Core/Inc/Interfaces/Sound/Note.h:37:10:virtual ELE3312::Note::~Note()	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:47:1:ELE3312::DACSound::DACSound()	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:53:6:virtual void ELE3312::DACSound::enableSound()	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:61:6:virtual void ELE3312::DACSound::disableSound()	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:69:6:virtual void ELE3312::DACSound::setFrequency(float)	3
+../Core/Src/NucleoImp/Sound/DACSound.cpp:85:6:virtual void ELE3312::DACSound::setNote(const ELE3312::Note&)	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:97:5:int ELE3312::DACSound::generateWaveLUT(uint32_t*, uint32_t*)	6
+../Core/Src/NucleoImp/Sound/DACSound.cpp:123:6:virtual void ELE3312::DACSound::update()	5
+../Core/Src/NucleoImp/Sound/DACSound.cpp:146:6:virtual void ELE3312::DACSound::setAmplitude(uint16_t)	1
+../Core/Src/NucleoImp/Sound/DACSound.cpp:154:10:virtual uint16_t ELE3312::DACSound::getAmplitude() const	1
+../Core/Inc/NucleoImp/Sound/DACSound.h:32:10:ELE3312::DACSound::~DACSound()	1
+../Core/Inc/NucleoImp/Sound/DACSound.h:32:10:virtual ELE3312::DACSound::~DACSound()	1

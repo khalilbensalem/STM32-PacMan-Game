@@ -1,0 +1,9 @@
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:36:1:ELE3312::Ringbuffer::Ringbuffer()	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:42:6:void ELE3312::Ringbuffer::setup()	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:51:1:ELE3312::Ringbuffer::~Ringbuffer()	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:60:6:bool ELE3312::Ringbuffer::write(uint8_t*, size_t)	32	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:81:8:size_t ELE3312::Ringbuffer::read(uint8_t*, size_t)	48	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:157:8:size_t ELE3312::Ringbuffer::getWriteAddr() const	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:164:8:size_t ELE3312::Ringbuffer::getReadAddr() const	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:171:8:size_t ELE3312::Ringbuffer::getCount() const	16	static
+../Core/Src/NucleoImp/SerialCom/Ringbuffer.cpp:181:10:uint8_t* ELE3312::Ringbuffer::getDataBuffer()	16	static

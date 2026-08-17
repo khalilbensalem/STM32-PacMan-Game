@@ -1,0 +1,11 @@
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\arm-none-eabi\thumb\v7e-m+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:17:1:ELE3312::PlayerChoiceMessage::PlayerChoiceMessage(ELE3312::PlayerCharacter)	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:23:1:ELE3312::PlayerChoiceMessage::PlayerChoiceMessage()	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:30:6:void ELE3312::PlayerChoiceMessage::setType(ELE3312::MessageType)	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:38:6:virtual void ELE3312::PlayerChoiceMessage::setData(uint8_t*, size_t)	2
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:51:13:ELE3312::MessageType ELE3312::PlayerChoiceMessage::getType()	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:58:8:virtual size_t ELE3312::PlayerChoiceMessage::getSize() const	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:65:16:virtual const uint8_t* ELE3312::PlayerChoiceMessage::getData() const	1
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:72:13:virtual std::string ELE3312::PlayerChoiceMessage::toString() const	3
+../Core/Src/Game/ComMessages/PlayerChoiceMessage.cpp:89:17:ELE3312::PlayerCharacter ELE3312::PlayerChoiceMessage::getPlayerChoice() const	1
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\new_allocator.h:104:7:std::__new_allocator<_Tp>::~__new_allocator() [with _Tp = char]	1

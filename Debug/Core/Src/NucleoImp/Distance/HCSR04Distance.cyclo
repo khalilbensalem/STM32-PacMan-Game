@@ -1,0 +1,14 @@
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:24:6:void ELE3312::captureCallback(TIM_HandleTypeDef*)	3
+../Core/Inc/Interfaces/Distance/Distance.h:17:8:constexpr ELE3312::Distance::Distance()	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:56:1:ELE3312::HCSR04Distance::HCSR04Distance()	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:70:6:void ELE3312::HCSR04Distance::setup(float, float, TIM_HandleTypeDef*)	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:83:7:virtual float ELE3312::HCSR04Distance::getMinDistance() const	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:94:7:virtual float ELE3312::HCSR04Distance::getMaxDistance() const	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:101:7:void ELE3312::HCSR04Distance::setMinDistance(float)	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:108:7:void ELE3312::HCSR04Distance::setMaxDistance(float)	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:120:6:virtual void ELE3312::HCSR04Distance::enableMeasurement()	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:130:6:virtual void ELE3312::HCSR04Distance::disableMeasurement()	1
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:141:6:virtual void ELE3312::HCSR04Distance::update_distance()	4
+../Core/Src/NucleoImp/Distance/HCSR04Distance.cpp:162:7:virtual float ELE3312::HCSR04Distance::getDistance() const	1
+../Core/Inc/NucleoImp/Distance/HCSR04Distance.h:20:12:ELE3312::HCSR04Distance::~HCSR04Distance()	1
+../Core/Inc/NucleoImp/Distance/HCSR04Distance.h:20:12:virtual ELE3312::HCSR04Distance::~HCSR04Distance()	1

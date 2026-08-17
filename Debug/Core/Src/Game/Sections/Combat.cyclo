@@ -1,0 +1,23 @@
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\arm-none-eabi\thumb\v7e-m+fp\hard\bits\gthr-default.h:229:1:int __gthread_key_delete(__gthread_key_t)	1
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/basic_string.h:4487:5:std::__cxx11::basic_string<char> std::literals::string_literals::operators(const char*, std::size_t)	1
+../Core/Inc/Game/Graphics/GraphObject.h:24:3:ELE3312::GraphObject::GraphObject()	1
+../Core/Inc/Game/Graphics/GraphObject.h:25:16:virtual void ELE3312::GraphObject::setup(const ELE3312::Rect&, ELE3312::Display*)	1
+../Core/Src/Game/Sections/Combat.cpp:30:6:void ELE3312::Combat::setup(ELE3312::Display*, ELE3312::Sound*, ELE3312::AnalogInput*, ELE3312::Distance*, ELE3312::Communication*, ELE3312::PlayerManager*)	1
+../Core/Inc/Game/Graphics/GraphObject.h:22:8:ELE3312::GraphObject::~GraphObject()	1
+../Core/Inc/Interfaces/Sound/Note.h:37:10:ELE3312::Note::~Note()	1
+../Core/Inc/Interfaces/Sound/Note.h:37:10:virtual ELE3312::Note::~Note()	1
+../Core/Inc/Game/Graphics/GraphObjects/PowerBar.h:28:7:ELE3312::PowerBar::~PowerBar()	1
+../Core/Inc/Game/Graphics/GraphObjects/PacMan.h:20:7:ELE3312::PacMan::PacMan()	1
+../Core/Inc/Game/Graphics/GraphObjects/PacMan.h:22:10:ELE3312::PacMan::~PacMan()	1
+../Core/Inc/Game/Graphics/GraphObjects/PacMan.h:22:10:virtual ELE3312::PacMan::~PacMan()	1
+../Core/Inc/Game/Graphics/GraphObjects/Ghost.h:23:10:ELE3312::Ghost::~Ghost()	1
+../Core/Inc/Game/Graphics/GraphObjects/Ghost.h:23:10:virtual ELE3312::Ghost::~Ghost()	1
+../Core/Src/Game/Sections/Combat.cpp:46:1:ELE3312::Combat::Combat()	1
+../Core/Src/Game/Sections/Combat.cpp:50:6:void ELE3312::Combat::initialize()	2
+../Core/Src/Game/Sections/Combat.cpp:96:6:void ELE3312::Combat::updatePlayerBar()	7
+../Core/Src/Game/Sections/Combat.cpp:136:6:bool ELE3312::Combat::run()	7
+../Core/Src/Game/Sections/Combat.cpp:172:6:void ELE3312::Combat::handleRemote(ELE3312::CombatMessage)	3
+../Core/Src/Game/Sections/Combat.cpp:187:6:void ELE3312::Combat::handleUserInput()	1
+C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\arm-none-eabi\include\c++\13.3.1\bits\new_allocator.h:104:7:std::__new_allocator<_Tp>::~__new_allocator() [with _Tp = char]	1
+../Core/Inc/Game/Sections/Combat.h:48:10:ELE3312::Combat::~Combat()	1
+../Core/Inc/Game/Sections/Combat.h:48:10:virtual ELE3312::Combat::~Combat()	1

@@ -1,0 +1,3 @@
+../Core/Src/Game/Player/PlayerManager.cpp:16:1:ELE3312::PlayerManager::PlayerManager()	1
+../Core/Src/Game/Player/PlayerManager.cpp:22:10:ELE3312::Player& ELE3312::PlayerManager::getPlayer()	1
+../Core/Src/Game/Player/PlayerManager.cpp:29:10:ELE3312::Player& ELE3312::PlayerManager::getOpponent()	1
